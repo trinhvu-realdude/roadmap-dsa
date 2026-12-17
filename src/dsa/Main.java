@@ -1,14 +1,15 @@
 package dsa;
 
+import dsa.cracker.Array;
 import dsa.roadmap.ArrayHashing;
 
 public class Main {
     public static void main(String[] args) {
-        ArrayHashing lc = new ArrayHashing();
+        Array solution = new Array();
 
-        int[] nums = {1, 2, 1, 2, 1, 2, 3, 1, 3, 2};
-        int k = 2;
-        printArrays(lc.topKFrequent(nums, k));
+        int[] arr = {0, 1, 2, 0, 1, 2};
+        solution.sort012(arr);
+        printArrays(arr);
     }
 
     private static void printArrays(int[] result) {
